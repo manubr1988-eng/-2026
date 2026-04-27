@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+    <meta charset="UTF-8">
+    <title>ಶಾಲಾ ವಾರ್ಷಿಕ ಕ್ರಿಯಾ ಯೋಜನೆ 2026-27</title>
+    <style>
+        /* ಪ್ರಿಂಟ್ ಸೆಟ್ಟಿಂಗ್ಸ್ */
+        @page { size: A4 landscape; margin: 8mm; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f0f8f5; margin: 0; padding: 20px; }
+        
+        .container { 
+            max-width: 1100px; 
+            margin: auto; 
+            background: white; 
+            padding: 20px; 
+            border-radius: 15px; 
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            border: 1px solid #2e7d32;
+        }
+        
+        /* ಹೆಡರ್ ವಿನ್ಯಾಸ */
+        .header-box { 
+            text-align: center; 
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://img.freepik.com/free-vector/school-building-concept-illustration_114360-8457.jpg') no-repeat center; 
+            background-size: cover;
+            padding: 40px 20px; 
+            border-radius: 12px; 
+            margin-bottom: 20px;
+            color: white !important;
+            -webkit-print-color-adjust: exact;
+        }
+        .header-box h1, .header-box p { outline: none; }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; background: white; table-layout: fixed; }
+        th, td { border: 1px solid #2e7d32; padding: 12px; text-align: left; outline: none; font-size: 14px; word-wrap: break-word; }
+        
+        th { background-color: #1b5e20 !important; color: white !important; text-align: center; -webkit-print-color-adjust: exact; }
+        
+        /* ಭಾಗ 1, 2, 3, 4 ಗ್ರೀನ್ ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್ */
+        .section-header { 
+            background: linear-gradient(90deg, #2e7d32, #4caf50) !important; 
+            color: white !important; 
+            font-weight: bold; 
+            text-align: center; 
+            font-size: 16px; 
+            -webkit-print-color-adjust: exact; 
+        }
+        
+        .col-month { background-color: #e8f5e9 !important; width: 12%; font-weight: bold; color: #1b5e20; -webkit-print-color-adjust: exact; }
+        .col-activity { background-color: #ffffff !important; width: 38%; -webkit-print-color-adjust: exact; }
+        .col-purpose { background-color: #f1f8e9 !important; width: 35%; color: #33691e; -webkit-print-color-adjust: exact; }
+        .col-time { background-color: #ffffff !important; width: 15%; text-align: center; font-weight: bold; -webkit-print-color-adjust: exact; }
+
+        /* ಎಡಿಟ್ ಮಾಡುವಾಗ ಟೆಕ್ಸ್ಟ್ ಬಣ್ಣ ಕಪ್ಪು ಆಗಲು */
+        [contenteditable="true"]:focus { 
+            color: black !important; 
+            background-color: #fffde7 !important; 
+            box-shadow: inset 0 0 5px rgba(0,0,0,0.2);
+        }
+
+        .selected-row { border: 3px solid #4caf50 !important; }
+
+        .no-print { text-align: center; margin-bottom: 20px; background: #fff; padding: 15px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .btn { padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; margin: 5px; color: white; transition: 0.3s; }
+        .btn-add { background-color: #2e7d32; }
+        .btn-print { background-color: #37474f; }
+
+        @media print {
+            .no-print { display: none; }
+            body { padding: 0; background: white; }
+            .container { box-shadow: none; border: none; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="no-print">
+    <button class="btn btn-add" onclick="addRowAtPoint()">+ ಈ ಸಾಲಿನ ಕೆಳಗೆ ಸೇರಿಸಿ (Add Row)</button>
+    <button class="btn btn-print" onclick="window.print()">ಪ್ರಿಂಟ್ / PDF ಸೇವ್</button>
+    <p style="font-size: 12px; color: #555;">ಯಾವುದೇ ಸಾಲಿನ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ ಆಮೇಲೆ 'Add Row' ಒತ್ತಿರಿ. ಎಡಿಟ್ ಮಾಡುವಾಗ ಅಕ್ಷರಗಳು ಕಪ್ಪು ಬಣ್ಣಕ್ಕೆ ಬದಲಾಗುತ್ತವೆ.</p>
+</div>
+
+<div class="container">
+    <div class="header-box">
+        <h1 contenteditable="true">ಶಾಲಾ ವಾರ್ಷಿಕ ಕ್ರಿಯಾ ಯೋಜನೆ: 2026-27</h1>
+        <p contenteditable="true" style="margin-top:15px; background: rgba(46, 125, 50, 0.8); display: inline-block; padding: 8px 25px; border-radius: 5px;">ಸರ್ಕಾರಿ ಕಿರಿಯ/ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ: </p>
+    </div>
+
+    <table id="planTable">
+        <thead>
+            <tr>
+                <th>ತಿಂಗಳು</th>
+                <th>ಚಟುವಟಿಕೆಗಳು</th>
+                <th>ಉದ್ದೇಶ / ಸಂಪನ್ಮೂಲಗಳು</th>
+                <th>ಸಮಯ / ಸಹಕಾರ</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody">
+            <tr class="section-header" onclick="selectRow(this)"><td colspan="4" contenteditable="true">ಭಾಗ 1: ಶಾಲಾ ಪ್ರಾರಂಭ ಮತ್ತು ಪೂರ್ವ ಸಿದ್ಧತೆ</td></tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಮೇ/ಜೂನ್ 2026</td>
+                <td class="col-activity" contenteditable="true">ಶಾಲಾ ಸ್ವಚ್ಛತೆ, ದಾಖಲಾತಿ ಆಂದೋಲನ, ಪ್ರಾರಂಭೋತ್ಸವ, ಸೇತುಬಂಧ ಪೂರ್ವ ಪರೀಕ್ಷೆ.</td>
+                <td class="col-purpose" contenteditable="true">ದಾಖಲಾತಿ ಹೆಚ್ಚಿಸುವುದು, ಸಮವಸ್ತ್ರ ಮತ್ತು ಪಠ್ಯಪುಸ್ತಕ ವಿತರಣೆ.</td>
+                <td class="col-time" contenteditable="true">ಜೂನ್ 30 ರವರೆಗೆ</td>
+            </tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಜೂನ್ 2026</td>
+                <td class="col-activity" contenteditable="true">1ನೇ ತರಗತಿ ದ್ವಿಭಾಷಾ ತರಗತಿ ಆರಂಭ. 2-7ನೇ ತರಗತಿ ಸೇತುಬಂಧ ಶಿಕ್ಷಣ (15 ದಿನಗಳು).</td>
+                <td class="col-purpose" contenteditable="true">ವಾರ್ಷಿಕ ಪಾಠಯೋಜನೆಯಡಿ ಶೇ. 10 ಪಠ್ಯ ಬೋಧನೆ.</td>
+                <td class="col-time" contenteditable="true">ಪಠ್ಯಪುಸ್ತಕಗಳು</td>
+            </tr>
+
+            <tr class="section-header" onclick="selectRow(this)"><td colspan="4" contenteditable="true">ಭಾಗ 2: ಮೊದಲನೇ ಸೆಮಿಸ್ಟರ್ (ಜುಲೈ - ಸೆಪ್ಟೆಂಬರ್)</td></tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಜುಲೈ 2026</td>
+                <td class="col-activity" contenteditable="true">1-7ನೇ ತರಗತಿ ಪಠ್ಯ ನಿರ್ವಹಣೆ. FA-1 ಪರೀಕ್ಷೆ, ಕ್ರೀಡಾಕೂಟ.</td>
+                <td class="col-purpose" contenteditable="true">CCE ಚಟುವಟಿಕೆಗಳು, ಚಿತ್ರಕಲಾ ಸ್ಪರ್ಧೆ, ತಾಯಂದಿರ ಸಭೆ.</td>
+                <td class="col-time" contenteditable="true">ಜುಲೈ 1-31</td>
+            </tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಆಗಸ್ಟ್ 2026</td>
+                <td class="col-activity" contenteditable="true">ಸ್ವಾತಂತ್ರ್ಯ ದಿನಾಚರಣೆ (ಆ-15). ಬ್ಯಾಗ್ ರಹಿತ ದಿನ, ಸಹಪಠ್ಯ ಚಟುವಟಿಕೆ.</td>
+                <td class="col-purpose" contenteditable="true">ದೇಶಭಕ್ತಿ ಜಾಗೃತಿ, ಭಾವನಾತ್ಮಕ ವಿಕಾಸ.</td>
+                <td class="col-time" contenteditable="true">ಆಗಸ್ಟ್ 1-31</td>
+            </tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಸೆಪ್ಟೆಂಬರ್ 2026</td>
+                <td class="col-activity" contenteditable="true">ಶಿಕ್ಷಕರ ದಿನಾಚರಣೆ, SA-1 ಪರೀಕ್ಷೆ.</td>
+                <td class="col-purpose" contenteditable="true">ಸಮುದಾಯದತ್ತ ಶಾಲೆ ಕಾರ್ಯಕ್ರಮ, ಮೌಲ್ಯಮಾಪನ.</td>
+                <td class="col-time" contenteditable="true">ಸೆಪ್ಟೆಂಬರ್ 1-30</td>
+            </tr>
+
+            <tr class="section-header" onclick="selectRow(this)"><td colspan="4" contenteditable="true">ಭಾಗ 3: ಎರಡನೇ ಸೆಮಿಸ್ಟರ್ (ಅಕ್ಟೋಬರ್ - ಜನವರಿ)</td></tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಅಕ್ಟೋಬರ್ 2026</td>
+                <td class="col-activity" contenteditable="true">ಗಾಂಧಿ ಜಯಂತಿ, ಸ್ವಚ್ಛತಾ ಆಂದೋಲನ, ದಸರಾ ರಜೆ ನಿರ್ವಹಣೆ.</td>
+                <td class="col-purpose" contenteditable="true">ಗೈರುಹಾಜರಿ ಮಕ್ಕಳ ಮನೆ ಭೇಟಿ, ಸಾಮಾಜಿಕ ಕಳಕಳಿ.</td>
+                <td class="col-time" contenteditable="true">ಅಕ್ಟೋಬರ್ 1-31</td>
+            </tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ನವೆಂಬರ್ 2026</td>
+                <td class="col-activity" contenteditable="true">ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ, ಮಕ್ಕಳ ದಿನಾಚರಣೆ ಆಚರಣೆ.</td>
+                <td class="col-purpose" contenteditable="true">ಕನ್ನಡ ಪ್ರೇಮ, ಮಕ್ಕಳ ಹಕ್ಕುಗಳ ಅರಿವು.</td>
+                <td class="col-time" contenteditable="true">ನವೆಂಬರ್ 1-30</td>
+            </tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಡಿಸೆಂಬರ್ 2026</td>
+                <td class="col-activity" contenteditable="true">ಶೈಕ್ಷಣಿಕ ಪ್ರವಾಸ, FA-3 ಚಟುವಟಿಕೆಗಳು.</td>
+                <td class="col-purpose" contenteditable="true">ಪರಿಸರ ವೀಕ್ಷಣೆ, ಯುವ ಸಂಸತ್ ಕಾರ್ಯಕ್ರಮ.</td>
+                <td class="col-time" contenteditable="true">ಡಿಸೆಂಬರ್ 1-31</td>
+            </tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಜನವರಿ 2027</td>
+                <td class="col-activity" contenteditable="true">ಗಣರಾಜ್ಯೋತ್ಸವ (ಜ-26), ಗಣಿತ-ವಿಜ್ಞಾನ ಮೇಳ.</td>
+                <td class="col-purpose" contenteditable="true">ಸಂವಿಧಾನದ ಮಹತ್ವ, ವೈಜ್ಞಾನಿಕ ಮನೋಭಾವ.</td>
+                <td class="col-time" contenteditable="true">ಜನವರಿ 1-31</td>
+            </tr>
+
+            <tr class="section-header" onclick="selectRow(this)"><td colspan="4" contenteditable="true">ಭಾಗ 4: ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಮುಕ್ತಾಯ (ಫೆಬ್ರವರಿ - ಏಪ್ರಿಲ್)</td></tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಫೆಬ್ರವರಿ 2027</td>
+                <td class="col-activity" contenteditable="true">FA-4 ಪರೀಕ್ಷೆ, ಶಾಲಾ ವಾರ್ಷಿಕೋತ್ಸವ ತಯಾರಿ.</td>
+                <td class="col-purpose" contenteditable="true">ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮಗಳು, ಪುನರಾವರ್ತನೆ.</td>
+                <td class="col-time" contenteditable="true">ಫೆಬ್ರವರಿ 1-28</td>
+            </tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಮಾರ್ಚ್ 2027</td>
+                <td class="col-activity" contenteditable="true">SA-2 ಪರೀಕ್ಷೆ, ವಾರ್ಷಿಕ ಮೌಲ್ಯಾಂಕನ ವಿಶ್ಲೇಷಣೆ.</td>
+                <td class="col-purpose" contenteditable="true">ವಾರ್ಷಿಕ ಪರೀಕ್ಷೆ ನಿರ್ವಹಣೆ, ಮೌಲ್ಯಮಾಪನ.</td>
+                <td class="col-time" contenteditable="true">ಮಾರ್ಚ್ 1-31</td>
+            </tr>
+            <tr onclick="selectRow(this)">
+                <td class="col-month" contenteditable="true">ಏಪ್ರಿಲ್ 2027</td>
+                <td class="col-activity" contenteditable="true">ಫಲಿತಾಂಶ ಘೋಷಣೆ, ಅಂಬೇಡ್ಕರ್ ಜಯಂತಿ ಆಚರಣೆ.</td>
+                <td class="col-purpose" contenteditable="true">ಮುಂದಿನ ವಿದ್ಯಾಭ್ಯಾಸಕ್ಕೆ ಮಾರ್ಗದರ್ಶನ.</td>
+                <td class="col-time" contenteditable="true">ಏಪ್ರಿಲ್ 1-14</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<script>
+    let activeRow = null;
+    function selectRow(row) {
+        if (activeRow) activeRow.classList.remove('selected-row');
+        activeRow = row;
+        activeRow.classList.add('selected-row');
+    }
+
+    function addRowAtPoint() {
+        const newRow = document.createElement("tr");
+        newRow.onclick = function() { selectRow(this); };
+        newRow.innerHTML = `
+            <td class="col-month" contenteditable="true">ಹೊಸ ತಿಂಗಳು</td>
+            <td class="col-activity" contenteditable="true">ಹೊಸ ಮಾಹಿತಿ...</td>
+            <td class="col-purpose" contenteditable="true">ವಿವರ ಬರೆಯಿರಿ...</td>
+            <td class="col-time" contenteditable="true">ಸಮಯ</td>
+        `;
+        if (activeRow) {
+            activeRow.insertAdjacentElement('afterend', newRow);
+        } else {
+            document.getElementById("tableBody").appendChild(newRow);
+        }
+    }
+</script>
+
+</body>
+</html>
